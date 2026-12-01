@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-24T21:45:15.695104+03:00",
-  "count": 2353,
+  "generated_at": "2026-12-01T11:24:17.722304+03:00",
+  "count": 2355,
   "funds": [
     {
       "code": "AAJ",
@@ -3370,6 +3370,13 @@
       "active": true
     },
     {
+      "code": "EPC",
+      "name": "EMLAK KATILIM PORTFÖY ÇOKLU VARLIK KATILIM FONU",
+      "type": "SEC",
+      "category": "Katılım Şemsiye Fonu",
+      "active": true
+    },
+    {
       "code": "EPG",
       "name": "RE-PIE PORTFÖY YÖNETİMİ A.Ş. EFOR PROJE GAYRİMENKUL YATIRIM FONU",
       "type": "RE",
@@ -3553,7 +3560,7 @@
     },
     {
       "code": "FBM",
-      "name": "AZİMUT PORTFÖY YÖNETİMİ A.Ş. FİBA BÜYÜME GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "name": "AZİMUT PORTFÖY YÖNETİMİ A.Ş. OLEKA HORİZON GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
       "category": null,
       "active": false
@@ -9730,6 +9737,13 @@
       "name": "NEO PORTFÖY KAR PAYI ÖDEYEN DEĞİŞKEN FON",
       "type": "SEC",
       "category": "Değişken Şemsiye Fonu",
+      "active": true
+    },
+    {
+      "code": "NKR",
+      "name": "NEO PORTFÖY KIYMETLİ MADENLER FONU",
+      "type": "SEC",
+      "category": "Kıymetli Madenler Şemsiye Fonu",
       "active": true
     },
     {
