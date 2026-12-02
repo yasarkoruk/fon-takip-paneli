@@ -1091,7 +1091,7 @@
   },
   {
     "date": "2026-11-30",
-    "fetched_at": "2026-12-02T07:05:55.624276+03:00",
+    "fetched_at": "2026-12-02T15:45:02.726460+03:00",
     "fund_code": "THF",
     "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
     "price": 0.0,
@@ -1101,7 +1101,17 @@
   },
   {
     "date": "2026-12-01",
-    "fetched_at": "2026-12-02T07:05:52.745076+03:00",
+    "fetched_at": "2026-12-02T15:44:59.538945+03:00",
+    "fund_code": "THF",
+    "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+    "price": 0.0,
+    "portfolio_size": 0.0,
+    "investor_count": 214402.0,
+    "shares_outstanding": 0.0
+  },
+  {
+    "date": "2026-12-02",
+    "fetched_at": "2026-12-02T15:44:55.994439+03:00",
     "fund_code": "THF",
     "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
     "price": 0.0,
