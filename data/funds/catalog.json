@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T11:24:17.722304+03:00",
-  "count": 2355,
+  "generated_at": "2026-12-03T11:49:08.580195+03:00",
+  "count": 2354,
   "funds": [
     {
       "code": "AAJ",
@@ -1240,13 +1240,6 @@
       "type": "SEC",
       "category": "Katılım Şemsiye Fonu",
       "active": true
-    },
-    {
-      "code": "BCP",
-      "name": "ONE PORTFÖY YÖNETİMİ A.Ş. BİRİNCİ PROJE GAYRİMENKUL YATIRIM FONU",
-      "type": "RE",
-      "category": null,
-      "active": false
     },
     {
       "code": "BDA",
@@ -12233,7 +12226,7 @@
     },
     {
       "code": "RAR",
-      "name": "İŞ PORTFÖY YÖNETİMİ A.Ş. ARAR ENERJİ GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "name": "İŞ PORTFÖY YÖNETİMİ A.Ş. DOKUZUNCU GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
       "category": null,
       "active": false
@@ -15166,7 +15159,7 @@
     },
     {
       "code": "YAL",
-      "name": "İŞ PORTFÖY YÖNETİMİ A.Ş. YALÇINLAR GAYRİMENKUL YATIRIM FONU",
+      "name": "İŞ PORTFÖY YÖNETİMİ A.Ş. HTY GAYRİMENKUL YATIRIM FONU",
       "type": "RE",
       "category": null,
       "active": false
