@@ -1138,5 +1138,15 @@
     "portfolio_size": 0.0,
     "investor_count": 214402.0,
     "shares_outstanding": 0.0
+  },
+  {
+    "date": "2026-12-07",
+    "fetched_at": "2026-12-07T23:35:25.146367+03:00",
+    "fund_code": "THF",
+    "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+    "price": 0.0,
+    "portfolio_size": 0.0,
+    "investor_count": 214402.0,
+    "shares_outstanding": 0.0
   }
 ]
