@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T06:27:45.257906+03:00",
-  "count": 2354,
+  "generated_at": "2026-12-10T10:26:22.044170+03:00",
+  "count": 2355,
   "funds": [
     {
       "code": "AAJ",
@@ -8202,6 +8202,13 @@
     {
       "code": "KZY",
       "name": "ASREM GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. KUZEY GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "type": "VC",
+      "category": null,
+      "active": false
+    },
+    {
+      "code": "L1T",
+      "name": "LTI FONUNA BAĞLI YAN HESAP (TRFSUMFA2614)",
       "type": "VC",
       "category": null,
       "active": false
