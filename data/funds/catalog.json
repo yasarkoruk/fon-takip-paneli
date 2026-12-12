@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T10:26:22.044170+03:00",
-  "count": 2355,
+  "generated_at": "2026-12-12T03:21:51.845102+03:00",
+  "count": 2356,
   "funds": [
     {
       "code": "AAJ",
@@ -12193,6 +12193,13 @@
       "code": "PYZ",
       "name": "İSTANBUL PORTFÖY YÖNETİMİ A.Ş. ARTI GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
+      "category": null,
+      "active": false
+    },
+    {
+      "code": "R1G",
+      "name": "RG1 FONUNA BAĞLI YAN HESAP (TLY FONU)",
+      "type": "RE",
       "category": null,
       "active": false
     },
