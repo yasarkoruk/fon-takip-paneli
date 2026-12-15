@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T06:23:12.194032+03:00",
+  "generated_at": "2026-12-15T14:49:18.169207+03:00",
   "timezone": "Europe/Istanbul",
   "funds": [
     {
@@ -1193,7 +1193,7 @@
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-12T03:15:57.074760+03:00",
+          "fetched_at": "2026-12-15T14:46:01.893778+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1203,7 +1203,17 @@
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T06:18:42.319104+03:00",
+          "fetched_at": "2026-12-15T14:44:52.040651+03:00",
+          "fund_code": "THF",
+          "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+          "price": 0.0,
+          "portfolio_size": 0.0,
+          "investor_count": 214402.0,
+          "shares_outstanding": 0.0
+        },
+        {
+          "date": "2026-12-15",
+          "fetched_at": "2026-12-15T14:44:49.376310+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1214,8 +1224,8 @@
       ],
       "metrics": {
         "current": {
-          "date": "2026-12-14",
-          "fetched_at": "2026-12-15T06:18:42.319104+03:00",
+          "date": "2026-12-15",
+          "fetched_at": "2026-12-15T14:44:49.376310+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -2541,13 +2551,24 @@
             "aum_change": 0.0,
             "price_return_pct": null,
             "quality_warnings": []
+          },
+          {
+            "date": "2026-12-15",
+            "estimated_net_flow": null,
+            "share_based_flow": 0.0,
+            "flow_method_gap": null,
+            "investor_change": 0.0,
+            "shares_change": 0.0,
+            "aum_change": 0.0,
+            "price_return_pct": null,
+            "quality_warnings": []
           }
         ],
         "periods": {
           "1": {
             "observations": 1,
-            "from": "2026-12-11",
-            "to": "2026-12-14",
+            "from": "2026-12-14",
+            "to": "2026-12-15",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2557,8 +2578,8 @@
           },
           "7": {
             "observations": 7,
-            "from": "2026-12-03",
-            "to": "2026-12-14",
+            "from": "2026-12-04",
+            "to": "2026-12-15",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2568,8 +2589,8 @@
           },
           "14": {
             "observations": 14,
-            "from": "2026-11-24",
-            "to": "2026-12-14",
+            "from": "2026-11-25",
+            "to": "2026-12-15",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2579,8 +2600,8 @@
           },
           "30": {
             "observations": 30,
-            "from": "2026-11-02",
-            "to": "2026-12-14",
+            "from": "2026-11-03",
+            "to": "2026-12-15",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2590,19 +2611,19 @@
           },
           "90": {
             "observations": 90,
-            "from": "2026-08-07",
-            "to": "2026-12-14",
-            "estimated_net_flow": 63497048082.39275,
-            "share_based_flow": 49817691016.40688,
-            "investor_change": 206674.0,
-            "shares_change": -758158848.0,
-            "aum_change": -1682137900.3,
+            "from": "2026-08-10",
+            "to": "2026-12-15",
+            "estimated_net_flow": 63329697531.39947,
+            "share_based_flow": 49651480359.65412,
+            "investor_change": 206293.0,
+            "shares_change": -832557889.0,
+            "aum_change": -1872732088.71,
             "return_pct": -100.0
           },
           "365": {
-            "observations": 119,
+            "observations": 120,
             "from": "2026-06-10",
-            "to": "2026-12-14",
+            "to": "2026-12-15",
             "estimated_net_flow": 64083589774.99894,
             "share_based_flow": 50400467227.82313,
             "investor_change": 206179.0,
@@ -2652,11 +2673,11 @@
       },
       "status": {
         "state": "warning",
-        "message": "1 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (PEN): Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-        "checked_at": "2026-12-15T06:23:12.189995+03:00",
-        "observations": 120,
-        "data_date": "2026-12-14",
-        "last_success_at": "2026-12-15T06:22:06.672222+03:00",
+        "message": "1 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (PEN): Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+        "checked_at": "2026-12-15T14:49:18.165049+03:00",
+        "observations": 121,
+        "data_date": "2026-12-15",
+        "last_success_at": "2026-12-15T14:48:13.009962+03:00",
         "summary": {
           "state": "error",
           "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
