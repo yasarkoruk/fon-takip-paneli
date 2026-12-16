@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:45:32.946608+03:00",
+  "generated_at": "2026-12-16T05:52:55.334764+03:00",
   "timezone": "Europe/Istanbul",
   "funds": [
     {
@@ -1053,7 +1053,7 @@
         },
         {
           "date": "2026-11-23",
-          "fetched_at": "2026-12-10T10:25:17.608881+03:00",
+          "fetched_at": "2026-12-16T05:52:09.474072+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1063,7 +1063,7 @@
         },
         {
           "date": "2026-11-24",
-          "fetched_at": "2026-12-10T10:25:14.570751+03:00",
+          "fetched_at": "2026-12-16T05:52:06.446298+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1073,7 +1073,7 @@
         },
         {
           "date": "2026-11-25",
-          "fetched_at": "2026-12-12T03:18:48.182037+03:00",
+          "fetched_at": "2026-12-16T05:52:03.415420+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1083,7 +1083,7 @@
         },
         {
           "date": "2026-11-26",
-          "fetched_at": "2026-12-12T03:18:11.481609+03:00",
+          "fetched_at": "2026-12-16T05:52:00.331581+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1183,7 +1183,7 @@
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-15T16:44:28.657355+03:00",
+          "fetched_at": "2026-12-16T05:51:17.644305+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1193,7 +1193,7 @@
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-15T16:44:25.603064+03:00",
+          "fetched_at": "2026-12-16T05:51:14.568661+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1203,7 +1203,7 @@
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-15T16:44:16.414671+03:00",
+          "fetched_at": "2026-12-16T05:51:05.013032+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1213,7 +1213,7 @@
         },
         {
           "date": "2026-12-15",
-          "fetched_at": "2026-12-15T16:44:13.182760+03:00",
+          "fetched_at": "2026-12-16T05:51:01.988199+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1225,7 +1225,7 @@
       "metrics": {
         "current": {
           "date": "2026-12-15",
-          "fetched_at": "2026-12-15T16:44:13.182760+03:00",
+          "fetched_at": "2026-12-16T05:51:01.988199+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -2673,14 +2673,14 @@
       },
       "status": {
         "state": "warning",
-        "message": "0 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (SEC): ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-        "checked_at": "2026-12-15T16:45:32.944229+03:00",
+        "message": "0 yeni işlem günü işlendi",
+        "checked_at": "2026-12-16T05:52:48.850678+03:00",
         "observations": 121,
         "data_date": "2026-12-15",
-        "last_success_at": "2026-12-15T16:45:27.266046+03:00",
+        "last_success_at": "2026-12-16T05:52:48.850678+03:00",
         "summary": {
           "state": "error",
-          "message": "TEFAS özet sorgusu başarısız: ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+          "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
         }
       }
     }
