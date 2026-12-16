@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:17:41.069436+03:00",
+  "generated_at": "2026-12-16T11:28:01.273753+03:00",
   "timezone": "Europe/Istanbul",
   "funds": [
     {
@@ -1203,7 +1203,7 @@
         },
         {
           "date": "2026-12-14",
-          "fetched_at": "2026-12-16T10:13:16.800080+03:00",
+          "fetched_at": "2026-12-16T11:23:43.260441+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1213,7 +1213,7 @@
         },
         {
           "date": "2026-12-15",
-          "fetched_at": "2026-12-16T10:13:13.739224+03:00",
+          "fetched_at": "2026-12-16T11:23:40.105997+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1223,7 +1223,7 @@
         },
         {
           "date": "2026-12-16",
-          "fetched_at": "2026-12-16T10:13:10.531015+03:00",
+          "fetched_at": "2026-12-16T11:23:36.986957+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1235,7 +1235,7 @@
       "metrics": {
         "current": {
           "date": "2026-12-16",
-          "fetched_at": "2026-12-16T10:13:10.531015+03:00",
+          "fetched_at": "2026-12-16T11:23:36.986957+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -2694,11 +2694,11 @@
       },
       "status": {
         "state": "warning",
-        "message": "1 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (PEN): Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-        "checked_at": "2026-12-16T10:17:41.065318+03:00",
+        "message": "0 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (SEC): Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+        "checked_at": "2026-12-16T11:28:01.269500+03:00",
         "observations": 122,
         "data_date": "2026-12-16",
-        "last_success_at": "2026-12-16T10:16:35.383281+03:00",
+        "last_success_at": "2026-12-16T11:26:57.267344+03:00",
         "summary": {
           "state": "error",
           "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
