@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T05:52:55.322150+03:00",
-  "count": 2357,
+  "generated_at": "2026-12-16T20:59:05.089559+03:00",
+  "count": 2359,
   "funds": [
     {
       "code": "AAJ",
@@ -9752,6 +9752,20 @@
       "type": "SEC",
       "category": "Hisse Senedi Şemsiye Fonu",
       "active": true
+    },
+    {
+      "code": "NL1",
+      "name": "NET VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. BİRİNCİ GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "type": "VC",
+      "category": null,
+      "active": false
+    },
+    {
+      "code": "NL2",
+      "name": "NET VARLIK GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. İKİNCİ GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "type": "VC",
+      "category": null,
+      "active": false
     },
     {
       "code": "NLA",
