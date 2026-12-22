@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T03:11:53.416343+03:00",
-  "count": 2359,
+  "generated_at": "2026-12-22T17:57:14.728749+03:00",
+  "count": 2354,
   "funds": [
     {
       "code": "AAJ",
@@ -6506,13 +6506,6 @@
       "active": true
     },
     {
-      "code": "IEO",
-      "name": "INVEO PORTFÖY YÖNETİMİ A.Ş. AVEON GLOBAL SİGORTA ÖZEL GİRİŞİM SERMAYESİ YATIRIM FONU",
-      "type": "VC",
-      "category": null,
-      "active": false
-    },
-    {
       "code": "IET",
       "name": "İŞ PORTFÖY YÖNETİMİ A.Ş. YENİLENEBİLİR ENERJİ TEKNOLOJİLERİ GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
@@ -6532,13 +6525,6 @@
       "type": "SEC",
       "category": "Hisse Senedi Şemsiye Fonu",
       "active": true
-    },
-    {
-      "code": "IFT",
-      "name": "INVEO PORTFÖY YÖNETİMİ A.Ş. ÜÇÜNCÜ FINTECH GİRİŞİM SERMAYESİ YATIRIM FONU",
-      "type": "VC",
-      "category": null,
-      "active": false
     },
     {
       "code": "IFV",
@@ -6761,13 +6747,6 @@
       "code": "IKG",
       "name": "AK PORTFÖY YÖNETİMİ A.Ş.İKİNCİ GAYRİMENKUL YATIRIM FONU",
       "type": "RE",
-      "category": null,
-      "active": false
-    },
-    {
-      "code": "IKJ",
-      "name": "INVEO PORTFÖY YÖNETİMİ A.Ş. EKOLOJİK YATIRIMLAR GİRİŞİM SERMAYESİ YATIRIM FONU",
-      "type": "VC",
       "category": null,
       "active": false
     },
@@ -8431,13 +8410,6 @@
       "active": false
     },
     {
-      "code": "MBF",
-      "name": "INVEO PORTFÖY YÖNETİMİ A.Ş. MOBİLFON GİRİŞİM SERMAYESİ YATIRIM FONU",
-      "type": "VC",
-      "category": null,
-      "active": false
-    },
-    {
       "code": "MBK",
       "name": "AKTİF PORTFÖY YÖNETİMİ A.Ş. MİNDVEST GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
@@ -9477,13 +9449,6 @@
       "code": "NG9",
       "name": "NEO PORTFÖY YÖNETİMİ A.Ş İTK VENTURES GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
-      "category": null,
-      "active": false
-    },
-    {
-      "code": "NGA",
-      "name": "INVEO PORTFÖY YÖNETİMİ A.Ş. BİRİNCİ GAYRİMENKUL YATIRIM FONU",
-      "type": "RE",
       "category": null,
       "active": false
     },
