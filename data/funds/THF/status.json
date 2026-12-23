@@ -1,12 +1,12 @@
 {
   "state": "warning",
-  "message": "1 yeni işlem günü işlendi",
-  "checked_at": "2026-12-23T17:44:58.424366+03:00",
+  "message": "0 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı",
+  "checked_at": "2026-12-23T23:23:09.122327+03:00",
   "observations": 127,
   "data_date": "2026-12-23",
-  "last_success_at": "2026-12-23T17:44:58.424366+03:00",
+  "last_success_at": "2026-12-23T23:23:09.122327+03:00",
   "summary": {
     "state": "error",
-    "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
+    "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
   }
 }
