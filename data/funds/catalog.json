@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:54:59.116792+03:00",
-  "count": 2354,
+  "generated_at": "2026-12-23T17:45:04.531096+03:00",
+  "count": 2355,
   "funds": [
     {
       "code": "AAJ",
@@ -922,6 +922,13 @@
     {
       "code": "AT4",
       "name": "ANATOLIA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. DÖRDÜNCÜ GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "type": "VC",
+      "category": null,
+      "active": false
+    },
+    {
+      "code": "AT8",
+      "name": "ANATOLIA GAYRİMENKUL VE GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. SEKİZİNCİ GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
       "category": null,
       "active": false

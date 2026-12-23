@@ -1,10 +1,10 @@
 {
   "state": "warning",
-  "message": "0 yeni işlem günü işlendi",
-  "checked_at": "2026-12-23T01:54:19.610117+03:00",
-  "observations": 126,
-  "data_date": "2026-12-22",
-  "last_success_at": "2026-12-23T01:54:19.610117+03:00",
+  "message": "1 yeni işlem günü işlendi",
+  "checked_at": "2026-12-23T17:44:58.424366+03:00",
+  "observations": 127,
+  "data_date": "2026-12-23",
+  "last_success_at": "2026-12-23T17:44:58.424366+03:00",
   "summary": {
     "state": "error",
     "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
