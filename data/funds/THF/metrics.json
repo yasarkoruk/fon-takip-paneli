@@ -1,7 +1,7 @@
 {
   "current": {
-    "date": "2026-12-23",
-    "fetched_at": "2026-12-24T01:39:23.432186+03:00",
+    "date": "2026-12-24",
+    "fetched_at": "2026-12-24T17:41:57.670337+03:00",
     "fund_code": "THF",
     "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
     "price": 0.0,
@@ -1404,13 +1404,24 @@
       "aum_change": 0.0,
       "price_return_pct": null,
       "quality_warnings": []
+    },
+    {
+      "date": "2026-12-24",
+      "estimated_net_flow": null,
+      "share_based_flow": 0.0,
+      "flow_method_gap": null,
+      "investor_change": 0.0,
+      "shares_change": 0.0,
+      "aum_change": 0.0,
+      "price_return_pct": null,
+      "quality_warnings": []
     }
   ],
   "periods": {
     "1": {
       "observations": 1,
-      "from": "2026-12-22",
-      "to": "2026-12-23",
+      "from": "2026-12-23",
+      "to": "2026-12-24",
       "estimated_net_flow": 0,
       "share_based_flow": 0,
       "investor_change": 0.0,
@@ -1420,8 +1431,8 @@
     },
     "7": {
       "observations": 7,
-      "from": "2026-12-14",
-      "to": "2026-12-23",
+      "from": "2026-12-15",
+      "to": "2026-12-24",
       "estimated_net_flow": 0,
       "share_based_flow": 0,
       "investor_change": 0.0,
@@ -1431,8 +1442,8 @@
     },
     "14": {
       "observations": 14,
-      "from": "2026-12-03",
-      "to": "2026-12-23",
+      "from": "2026-12-04",
+      "to": "2026-12-24",
       "estimated_net_flow": 0,
       "share_based_flow": 0,
       "investor_change": 0.0,
@@ -1442,8 +1453,8 @@
     },
     "30": {
       "observations": 30,
-      "from": "2026-11-11",
-      "to": "2026-12-23",
+      "from": "2026-11-12",
+      "to": "2026-12-24",
       "estimated_net_flow": 0,
       "share_based_flow": 0,
       "investor_change": 0.0,
@@ -1453,19 +1464,19 @@
     },
     "90": {
       "observations": 90,
-      "from": "2026-08-18",
-      "to": "2026-12-23",
-      "estimated_net_flow": 52650639980.14484,
-      "share_based_flow": 39039701424.67747,
-      "investor_change": 184294.0,
-      "shares_change": -5332816885.0,
-      "aum_change": -12932546095.49,
+      "from": "2026-08-19",
+      "to": "2026-12-24",
+      "estimated_net_flow": 49176232444.64352,
+      "share_based_flow": 35579766906.216644,
+      "investor_change": 173353.0,
+      "shares_change": -6753574680.0,
+      "aum_change": -16515604452.24,
       "return_pct": -100.0
     },
     "365": {
-      "observations": 126,
+      "observations": 127,
       "from": "2026-06-10",
-      "to": "2026-12-23",
+      "to": "2026-12-24",
       "estimated_net_flow": 64083589774.99894,
       "share_based_flow": 50400467227.82313,
       "investor_change": 206179.0,

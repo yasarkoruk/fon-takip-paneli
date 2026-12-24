@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T01:43:17.589436+03:00",
-  "count": 2355,
+  "generated_at": "2026-12-24T17:51:06.757064+03:00",
+  "count": 2356,
   "funds": [
     {
       "code": "AAJ",
@@ -8258,6 +8258,13 @@
     {
       "code": "LK2",
       "name": "ALKİMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. İKİNCİ GİRİŞİM SERMAYESİ YATIRIM FONU",
+      "type": "VC",
+      "category": null,
+      "active": false
+    },
+    {
+      "code": "LK3",
+      "name": "ALKİMA GİRİŞİM SERMAYESİ PORTFÖY YÖNETİMİ A.Ş. ÜÇÜNCÜ GİRİŞİM SERMAYESİ YATIRIM FONU",
       "type": "VC",
       "category": null,
       "active": false
