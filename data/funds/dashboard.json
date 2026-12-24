@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:51:06.773309+03:00",
+  "generated_at": "2026-12-24T23:24:54.304396+03:00",
   "timezone": "Europe/Istanbul",
   "funds": [
     {
@@ -1263,7 +1263,7 @@
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-24T17:42:04.014651+03:00",
+          "fetched_at": "2026-12-24T23:20:30.654023+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1273,7 +1273,7 @@
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-24T17:42:00.930630+03:00",
+          "fetched_at": "2026-12-24T23:20:27.590863+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1283,7 +1283,7 @@
         },
         {
           "date": "2026-12-24",
-          "fetched_at": "2026-12-24T17:41:57.670337+03:00",
+          "fetched_at": "2026-12-24T23:20:24.816206+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1295,7 +1295,7 @@
       "metrics": {
         "current": {
           "date": "2026-12-24",
-          "fetched_at": "2026-12-24T17:41:57.670337+03:00",
+          "fetched_at": "2026-12-24T23:20:24.816206+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -2820,14 +2820,14 @@
       },
       "status": {
         "state": "warning",
-        "message": "1 yeni işlem günü işlendi",
-        "checked_at": "2026-12-24T17:51:00.673424+03:00",
+        "message": "0 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (PEN): Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+        "checked_at": "2026-12-24T23:24:54.299896+03:00",
         "observations": 128,
         "data_date": "2026-12-24",
-        "last_success_at": "2026-12-24T17:51:00.673424+03:00",
+        "last_success_at": "2026-12-24T23:23:48.879552+03:00",
         "summary": {
           "state": "error",
-          "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+          "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     }
