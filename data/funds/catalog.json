@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T17:51:06.757064+03:00",
+  "generated_at": "2026-12-26T01:35:06.095412+03:00",
   "count": 2356,
   "funds": [
     {
@@ -13836,7 +13836,7 @@
     },
     {
       "code": "SUC",
-      "name": "ÜNLÜ PORTFÖY ÜÇÜNCÜ DEĞIŞKEN FON",
+      "name": "ÜNLÜ PORTFÖY ÇOKLU VARLIK DEĞİŞKEN FON",
       "type": "SEC",
       "category": "Değişken Şemsiye Fonu",
       "active": true
