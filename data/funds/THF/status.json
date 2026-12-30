@@ -1,12 +1,12 @@
 {
   "state": "warning",
-  "message": "1 yeni işlem günü işlendi; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (SEC): ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-  "checked_at": "2026-12-30T18:01:00.033353+03:00",
+  "message": "0 yeni işlem günü işlendi",
+  "checked_at": "2026-12-30T23:58:34.211760+03:00",
   "observations": 132,
   "data_date": "2026-12-30",
-  "last_success_at": "2026-12-30T18:00:54.865567+03:00",
+  "last_success_at": "2026-12-30T23:58:34.211760+03:00",
   "summary": {
     "state": "error",
-    "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+    "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
   }
 }
