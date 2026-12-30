@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T02:15:34.325830+03:00",
+  "generated_at": "2026-12-30T18:01:00.037592+03:00",
   "timezone": "Europe/Istanbul",
   "funds": [
     {
@@ -1103,7 +1103,7 @@
         },
         {
           "date": "2026-11-30",
-          "fetched_at": "2026-12-24T17:48:18.563435+03:00",
+          "fetched_at": "2026-12-30T18:00:12.488012+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1113,7 +1113,7 @@
         },
         {
           "date": "2026-12-01",
-          "fetched_at": "2026-12-24T17:48:15.607844+03:00",
+          "fetched_at": "2026-12-30T18:00:09.736397+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1123,7 +1123,7 @@
         },
         {
           "date": "2026-12-02",
-          "fetched_at": "2026-12-24T17:48:12.691805+03:00",
+          "fetched_at": "2026-12-30T18:00:06.978882+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1133,7 +1133,7 @@
         },
         {
           "date": "2026-12-03",
-          "fetched_at": "2026-12-24T17:47:35.556990+03:00",
+          "fetched_at": "2026-12-30T17:59:30.177155+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1143,7 +1143,7 @@
         },
         {
           "date": "2026-12-04",
-          "fetched_at": "2026-12-24T17:47:32.452511+03:00",
+          "fetched_at": "2026-12-30T17:59:27.421907+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1153,7 +1153,7 @@
         },
         {
           "date": "2026-12-07",
-          "fetched_at": "2026-12-24T17:46:48.496794+03:00",
+          "fetched_at": "2026-12-30T17:59:19.156885+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1163,7 +1163,7 @@
         },
         {
           "date": "2026-12-08",
-          "fetched_at": "2026-12-24T17:46:45.585264+03:00",
+          "fetched_at": "2026-12-30T17:59:16.426898+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1173,7 +1173,7 @@
         },
         {
           "date": "2026-12-09",
-          "fetched_at": "2026-12-24T17:46:08.477406+03:00",
+          "fetched_at": "2026-12-30T17:58:39.668178+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1183,7 +1183,7 @@
         },
         {
           "date": "2026-12-10",
-          "fetched_at": "2026-12-24T17:46:05.372417+03:00",
+          "fetched_at": "2026-12-30T17:58:36.910345+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1193,7 +1193,7 @@
         },
         {
           "date": "2026-12-11",
-          "fetched_at": "2026-12-26T01:33:25.381391+03:00",
+          "fetched_at": "2026-12-30T17:58:34.158797+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1213,7 +1213,7 @@
         },
         {
           "date": "2026-12-15",
-          "fetched_at": "2026-12-26T01:33:14.437327+03:00",
+          "fetched_at": "2026-12-30T17:57:48.718123+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1223,7 +1223,7 @@
         },
         {
           "date": "2026-12-16",
-          "fetched_at": "2026-12-26T01:33:11.448957+03:00",
+          "fetched_at": "2026-12-30T17:57:45.964195+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1233,7 +1233,7 @@
         },
         {
           "date": "2026-12-17",
-          "fetched_at": "2026-12-24T17:44:01.757991+03:00",
+          "fetched_at": "2026-12-30T17:57:43.212432+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1243,7 +1243,7 @@
         },
         {
           "date": "2026-12-18",
-          "fetched_at": "2026-12-24T17:43:24.669091+03:00",
+          "fetched_at": "2026-12-30T17:57:06.433791+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1253,7 +1253,7 @@
         },
         {
           "date": "2026-12-21",
-          "fetched_at": "2026-12-26T01:32:37.259742+03:00",
+          "fetched_at": "2026-12-30T17:56:58.173531+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1263,7 +1263,7 @@
         },
         {
           "date": "2026-12-22",
-          "fetched_at": "2026-12-30T00:41:17.792436+03:00",
+          "fetched_at": "2026-12-30T17:56:55.425520+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1273,7 +1273,7 @@
         },
         {
           "date": "2026-12-23",
-          "fetched_at": "2026-12-26T01:32:31.782153+03:00",
+          "fetched_at": "2026-12-30T17:56:18.670466+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1283,7 +1283,7 @@
         },
         {
           "date": "2026-12-24",
-          "fetched_at": "2026-12-30T00:39:51.267046+03:00",
+          "fetched_at": "2026-12-30T17:56:15.913175+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1293,7 +1293,7 @@
         },
         {
           "date": "2026-12-25",
-          "fetched_at": "2026-12-30T00:38:54.859921+03:00",
+          "fetched_at": "2026-12-30T17:56:13.148214+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1303,7 +1303,7 @@
         },
         {
           "date": "2026-12-28",
-          "fetched_at": "2026-12-30T02:11:37.432325+03:00",
+          "fetched_at": "2026-12-30T17:55:30.872236+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1313,7 +1313,17 @@
         },
         {
           "date": "2026-12-29",
-          "fetched_at": "2026-12-30T02:11:34.338947+03:00",
+          "fetched_at": "2026-12-30T17:55:28.101741+03:00",
+          "fund_code": "THF",
+          "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
+          "price": 0.0,
+          "portfolio_size": 0.0,
+          "investor_count": 214402.0,
+          "shares_outstanding": 0.0
+        },
+        {
+          "date": "2026-12-30",
+          "fetched_at": "2026-12-30T17:55:24.951816+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -1324,8 +1334,8 @@
       ],
       "metrics": {
         "current": {
-          "date": "2026-12-29",
-          "fetched_at": "2026-12-30T02:11:34.338947+03:00",
+          "date": "2026-12-30",
+          "fetched_at": "2026-12-30T17:55:24.951816+03:00",
           "fund_code": "THF",
           "fund_name": "TERA PORTFÖY HİSSE SENEDİ (TL) FONU (HİSSE SENEDİ YOĞUN FON)",
           "price": 0.0,
@@ -2772,13 +2782,24 @@
             "aum_change": 0.0,
             "price_return_pct": null,
             "quality_warnings": []
+          },
+          {
+            "date": "2026-12-30",
+            "estimated_net_flow": null,
+            "share_based_flow": 0.0,
+            "flow_method_gap": null,
+            "investor_change": 0.0,
+            "shares_change": 0.0,
+            "aum_change": 0.0,
+            "price_return_pct": null,
+            "quality_warnings": []
           }
         ],
         "periods": {
           "1": {
             "observations": 1,
-            "from": "2026-12-28",
-            "to": "2026-12-29",
+            "from": "2026-12-29",
+            "to": "2026-12-30",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2788,8 +2809,8 @@
           },
           "7": {
             "observations": 7,
-            "from": "2026-12-18",
-            "to": "2026-12-29",
+            "from": "2026-12-21",
+            "to": "2026-12-30",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2799,8 +2820,8 @@
           },
           "14": {
             "observations": 14,
-            "from": "2026-12-09",
-            "to": "2026-12-29",
+            "from": "2026-12-10",
+            "to": "2026-12-30",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2810,8 +2831,8 @@
           },
           "30": {
             "observations": 30,
-            "from": "2026-11-17",
-            "to": "2026-12-29",
+            "from": "2026-11-18",
+            "to": "2026-12-30",
             "estimated_net_flow": 0,
             "share_based_flow": 0,
             "investor_change": 0.0,
@@ -2821,19 +2842,19 @@
           },
           "90": {
             "observations": 90,
-            "from": "2026-08-24",
-            "to": "2026-12-29",
-            "estimated_net_flow": 30821653368.59201,
-            "share_based_flow": 17357213187.71338,
-            "investor_change": 143872.0,
-            "shares_change": -13972780005.0,
-            "aum_change": -35800062426.34,
+            "from": "2026-08-25",
+            "to": "2026-12-30",
+            "estimated_net_flow": 25584264735.388527,
+            "share_based_flow": 12142386138.976315,
+            "investor_change": 134235.0,
+            "shares_change": -15999322195.0,
+            "aum_change": -41348610876.31,
             "return_pct": -100.0
           },
           "365": {
-            "observations": 130,
+            "observations": 131,
             "from": "2026-06-10",
-            "to": "2026-12-29",
+            "to": "2026-12-30",
             "estimated_net_flow": 64083589774.99894,
             "share_based_flow": 50400467227.82313,
             "investor_change": 206179.0,
@@ -2883,14 +2904,14 @@
       },
       "status": {
         "state": "warning",
-        "message": "0 yeni işlem günü işlendi; 2 tarih geçici olarak alınamadı ve sonraki taramada yeniden denenecek; art arda zaman aşımı nedeniyle tarama erken sonlandırıldı; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (ETF): Timeout: Failed to perform, curl: (28) Connection timed out after 30000 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
-        "checked_at": "2026-12-30T02:15:34.321694+03:00",
-        "observations": 131,
-        "data_date": "2026-12-29",
-        "last_success_at": "2026-12-30T02:14:27.448687+03:00",
+        "message": "1 yeni işlem günü işlendi; Fon kataloğu güncellenemedi: TEFAS fon kataloğu alınamadı (SEC): ConnectionError: Failed to perform, curl: (56) Connection closed abruptly. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.",
+        "checked_at": "2026-12-30T18:01:00.033353+03:00",
+        "observations": 132,
+        "data_date": "2026-12-30",
+        "last_success_at": "2026-12-30T18:00:54.865567+03:00",
         "summary": {
           "state": "error",
-          "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
+          "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Connection timed out after 30001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
         }
       }
     }
