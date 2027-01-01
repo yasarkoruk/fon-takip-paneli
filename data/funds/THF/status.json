@@ -1,12 +1,12 @@
 {
   "state": "warning",
   "message": "0 yeni işlem günü işlendi; beklenen yakın dönem için yeni TEFAS kaydı doğrulanamadı (tatil veya yayın gecikmesi olabilir)",
-  "checked_at": "2027-01-02T02:23:04.623013+03:00",
+  "checked_at": "2027-01-02T02:24:38.146479+03:00",
   "observations": 133,
   "data_date": "2026-12-31",
   "last_success_at": "2027-01-01T02:17:20.905776+03:00",
   "summary": {
     "state": "error",
-    "message": "TEFAS özet sorgusu başarısız: ValueError: TEFAS yanıtında fon için kayıt bulunamadı"
+    "message": "TEFAS özet sorgusu başarısız: Timeout: Failed to perform, curl: (28) Failed to connect to www.tefas.gov.tr:443 after 21469 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
   }
 }
